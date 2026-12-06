@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "katana",
+  "version": "${version}",
+  "name": "Katana Client",
+  "description": "Wlasny klient: HUD, edytor HUD, kosmetyki (wings, hats, capes, back) i ekran tytulowy z animowanym tlem.",
+  "authors": ["Ty"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.katana.KatanaClient"]
+  },
+  "mixins": ["katana.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

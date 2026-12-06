@@ -1,0 +1,186 @@
+[
+  {
+    "id": "wings_angel",
+    "type": "wings",
+    "name": "Angel Wings",
+    "rarity": "rare",
+    "model": "wings",
+    "glow": false
+  },
+  {
+    "id": "wings_raven",
+    "type": "wings",
+    "name": "Raven Wings",
+    "rarity": "epic",
+    "model": "wings",
+    "glow": false
+  },
+  {
+    "id": "wings_demon",
+    "type": "wings",
+    "name": "Demon Wings",
+    "rarity": "epic",
+    "model": "wings",
+    "glow": false
+  },
+  {
+    "id": "wings_neon",
+    "type": "wings",
+    "name": "Neon Wings",
+    "rarity": "legendary",
+    "model": "wings",
+    "glow": true
+  },
+  {
+    "id": "wings_dragon",
+    "type": "wings",
+    "name": "Dragon Wings",
+    "rarity": "legendary",
+    "model": "wings",
+    "glow": false
+  },
+  {
+    "id": "wings_butterfly",
+    "type": "wings",
+    "name": "Butterfly Wings",
+    "rarity": "rare",
+    "model": "wings",
+    "glow": false
+  },
+  {
+    "id": "cape_sun",
+    "type": "cape",
+    "name": "Rising Sun Cape",
+    "rarity": "epic",
+    "model": "cape",
+    "glow": false
+  },
+  {
+    "id": "cape_sakura",
+    "type": "cape",
+    "name": "Sakura Cape",
+    "rarity": "rare",
+    "model": "cape",
+    "glow": false
+  },
+  {
+    "id": "cape_galaxy",
+    "type": "cape",
+    "name": "Galaxy Cape",
+    "rarity": "legendary",
+    "model": "cape",
+    "glow": false
+  },
+  {
+    "id": "cape_inferno",
+    "type": "cape",
+    "name": "Inferno Cape",
+    "rarity": "epic",
+    "model": "cape",
+    "glow": false
+  },
+  {
+    "id": "cape_cyber",
+    "type": "cape",
+    "name": "Cyber Cape",
+    "rarity": "rare",
+    "model": "cape",
+    "glow": false
+  },
+  {
+    "id": "cape_moon",
+    "type": "cape",
+    "name": "Moonlight Cape",
+    "rarity": "common",
+    "model": "cape",
+    "glow": false
+  },
+  {
+    "id": "hat_kasa",
+    "type": "hat",
+    "name": "Kasa (Straw Hat)",
+    "rarity": "common",
+    "model": "kasa",
+    "glow": false
+  },
+  {
+    "id": "hat_horns",
+    "type": "hat",
+    "name": "Oni Horns",
+    "rarity": "epic",
+    "model": "horns",
+    "glow": false
+  },
+  {
+    "id": "hat_cat_ears",
+    "type": "hat",
+    "name": "Cat Ears",
+    "rarity": "rare",
+    "model": "ears",
+    "glow": false
+  },
+  {
+    "id": "hat_fox_ears",
+    "type": "hat",
+    "name": "Kitsune Ears",
+    "rarity": "epic",
+    "model": "ears",
+    "glow": false
+  },
+  {
+    "id": "hat_halo",
+    "type": "hat",
+    "name": "Halo",
+    "rarity": "legendary",
+    "model": "halo",
+    "glow": true
+  },
+  {
+    "id": "hat_crown",
+    "type": "hat",
+    "name": "Crown",
+    "rarity": "legendary",
+    "model": "crown",
+    "glow": false
+  },
+  {
+    "id": "hat_tophat",
+    "type": "hat",
+    "name": "Top Hat",
+    "rarity": "common",
+    "model": "tophat",
+    "glow": false
+  },
+  {
+    "id": "back_katana_kuro",
+    "type": "back",
+    "name": "Katana (Kuro)",
+    "rarity": "legendary",
+    "model": "katana",
+    "glow": false
+  },
+  {
+    "id": "back_katana_aka",
+    "type": "back",
+    "name": "Katana (Aka)",
+    "rarity": "legendary",
+    "model": "katana",
+    "glow": false
+  },
+  {
+    "id": "back_backpack",
+    "type": "back",
+    "name": "Backpack",
+    "rarity": "common",
+    "model": "backpack",
+    "glow": false
+  },
+  {
+    "id": "back_quiver",
+    "type": "back",
+    "name": "Quiver",
+    "rarity": "rare",
+    "model": "quiver",
+    "glow": false
+  }
+]
